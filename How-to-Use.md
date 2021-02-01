@@ -24,5 +24,6 @@ Export your spreadsheet as a CSV, and compile it with this code to make your fin
 
 ![Final Presentation](https://user-images.githubusercontent.com/1202938/106522307-62c5ce00-6494-11eb-899e-b985f3f0cf5d.png)
 
-- Example Spreadsheet: https://docs.google.com/spreadsheets/d/1s0Uu0F25bJKfvDyh175VsRdVZ9csWJDlBvCExxMBC-w/edit#gid=0
-- Example Presentation: https://ehgoodenough.github.io/gamejamfinale
+
+### Examples ###
+[Example Spreadsheet](https://docs.google.com/spreadsheets/d/1s0Uu0F25bJKfvDyh175VsRdVZ9csWJDlBvCExxMBC-w/edit#gid=0) and [Example Presentation](https://ehgoodenough.github.io/gamejamfinale)
