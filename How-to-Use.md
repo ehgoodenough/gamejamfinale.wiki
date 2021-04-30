@@ -20,10 +20,11 @@ Feel free to add extra columns. The presentation will ignore most of them. (Exce
 
 ![](https://user-images.githubusercontent.com/1202938/106522106-0b276280-6494-11eb-8c09-e6358cd59ca7.png)
 
-Export your spreadsheet as a CSV, and compile it with this code to make your finale~!
+Copy your link into https://ehgoodenough.github.io/gamejamfinale to generate your finale~!
 
 ![Final Presentation](https://user-images.githubusercontent.com/1202938/106522307-62c5ce00-6494-11eb-899e-b985f3f0cf5d.png)
 
+If somebody edits the google sheet after you generated the finale, you'll need to reload the page.
 
 ### Examples ###
-[Example Spreadsheet](https://docs.google.com/spreadsheets/d/1s0Uu0F25bJKfvDyh175VsRdVZ9csWJDlBvCExxMBC-w/edit#gid=0) and [Example Presentation](https://ehgoodenough.github.io/gamejamfinale)
+[Example Spreadsheet](https://docs.google.com/spreadsheets/d/1s0Uu0F25bJKfvDyh175VsRdVZ9csWJDlBvCExxMBC-w/edit#gid=0) and [Example Presentation](https://ehgoodenough.github.io/gamejamfinale/#/1s0Uu0F25bJKfvDyh175VsRdVZ9csWJDlBvCExxMBC-w/)
